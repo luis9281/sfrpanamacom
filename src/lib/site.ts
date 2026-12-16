@@ -5,7 +5,7 @@ export const site = {
   gaId: "G-M577BGMMF1",
   title: "SFR Panamá | Soporte técnico, Cloud AWS e IA para empresas",
   description:
-    "Soporte técnico outsourcing, consultoría TI, cloud AWS, inteligencia artificial, desarrollo web y ciberseguridad para pequeñas y medianas empresas en Panamá. Más de 15 años de experiencia y soporte 24/7.",
+    "Soporte técnico outsourcing, consultoría TI, cloud AWS, inteligencia artificial, desarrollo web y ciberseguridad para pequeñas y medianas empresas en Panamá. Más de 15 años de experiencia y soporte 24/7 para empresas con contrato.",
   phoneDisplay: "+507 6671-2959",
   phoneE164: "+50766712959",
   phoneHref: "tel:+50766712959",

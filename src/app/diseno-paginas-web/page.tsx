@@ -282,8 +282,8 @@ export default function WebDesignPage() {
                 Páginas web que hemos creado
               </h2>
               <p className="mt-4 text-base leading-relaxed text-brand-charcoal-light/80">
-                Empresas panameñas de aduanas, salud, software, turismo, industria
-                marina, eventos, mantenimiento de elevadores, derecho y
+                Empresas panameñas de aduanas, salud, seguridad, software, turismo,
+                industria marina, eventos, mantenimiento de elevadores, derecho y
                 arquitectura confían en nosotros. Pasa el cursor sobre
                 cada diseño para recorrerlo y haz clic para visitar el sitio.
               </p>

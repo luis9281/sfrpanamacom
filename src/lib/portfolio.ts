@@ -52,6 +52,16 @@ export const portfolio = [
     height: 1800,
   },
   {
+    slug: "cmconcepcion",
+    name: "Centro Médico La Concepción",
+    url: "https://www.cmconcepcion.com",
+    domain: "cmconcepcion.com",
+    industry: "Salud",
+    description: "Clínica en Bugaba, Chiriquí: medicina general, especialistas, laboratorio, ultrasonidos y visitas a domicilio.",
+    accent: "#3a3086",
+    height: 1800,
+  },
+  {
     slug: "elevadorescling",
     name: "Cling Company",
     url: "https://elevadorescling.com",
@@ -59,6 +69,16 @@ export const portfolio = [
     industry: "Mantenimiento de elevadores",
     description: "Mantenimiento preventivo y reparación de elevadores para edificios PH, con planes mensuales y soporte 24/7.",
     accent: "#b8924f",
+    height: 1800,
+  },
+  {
+    slug: "copasecuva",
+    name: "Copasecuva",
+    url: "https://www.copasecuva.com",
+    domain: "copasecuva.com",
+    industry: "Seguridad privada",
+    description: "Empresa de seguridad con certificación ISO 9001: vigilancia física, custodia de personas, monitoreo y seguridad electrónica.",
+    accent: "#1e8a3c",
     height: 1800,
   },
   {

@@ -21,9 +21,10 @@ export default function ClientsStrip() {
           </Link>
         </div>
 
-        <ul className="mt-5 flex flex-wrap items-center gap-x-8 gap-y-4">
+        {/* Cuadrícula de 6 columnas en escritorio: 12 clientes = dos filas parejas */}
+        <ul className="mt-5 grid grid-cols-2 items-center gap-x-6 gap-y-4 sm:grid-cols-3 lg:grid-cols-6">
           {clients.map((client) => (
-            <li key={client.name} className="flex h-10 items-center">
+            <li key={client.name} className="flex min-h-10 items-center leading-tight">
               {client.logo ? (
                 // eslint-disable-next-line @next/next/no-img-element
                 <img
@@ -34,7 +35,7 @@ export default function ClientsStrip() {
                   className="h-full w-auto max-w-36 object-contain opacity-80 grayscale transition hover:opacity-100 hover:grayscale-0"
                 />
               ) : (
-                <span className="font-heading text-base font-bold text-brand-charcoal/70 sm:text-lg">
+                <span className="font-heading text-[15px] font-bold text-brand-charcoal/70 xl:text-base">
                   {client.name}
                 </span>
               )}

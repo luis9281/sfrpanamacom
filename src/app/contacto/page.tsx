@@ -126,13 +126,13 @@ export default function ContactPage() {
               </ul>
               <p className="mt-6 flex items-center gap-2.5 border-t border-white/10 pt-5 text-sm text-white/70">
                 <Clock size={17} className="shrink-0 text-brand-green" />
-                Soporte técnico disponible 24/7
+                Soporte 24/7 para empresas con contrato fijo
               </p>
               <p className="mt-3 flex items-start gap-2.5 text-sm text-white/70">
                 <Wallet size={17} className="mt-0.5 shrink-0 text-brand-green" />
                 <span>
-                  Consultas desde {terms.consultFrom}. Visitas en sitio en {terms.onsiteResponse}, según la
-                  distancia, o soporte remoto si la falla lo permite.
+                  Consultas desde {terms.consultFrom}. En casos fortuitos, visitas en sitio en {terms.onsiteResponse}
+                  según la distancia, o soporte remoto si la falla lo permite.
                 </span>
               </p>
             </div>

@@ -8,8 +8,8 @@ const reasons = [
     description: "Trayectoria comprobada apoyando pymes en Panamá.",
   },
   {
-    title: "Soporte 24/7",
-    description: "Tu operación TI nunca se detiene, ni siquiera un momento.",
+    title: "Soporte 24/7 con contrato",
+    description: "Para empresas con contrato fijo, tu operación TI no se detiene.",
   },
   {
     title: `Consultas desde ${terms.consultFrom}`,
@@ -17,7 +17,7 @@ const reasons = [
   },
   {
     title: `Visitas en ${terms.onsiteResponse}`,
-    description: "Según la distancia, y soporte remoto cuando la falla lo permite.",
+    description: "En casos fortuitos, según la distancia, o soporte remoto si la falla lo permite.",
   },
 ];
 

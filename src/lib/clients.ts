@@ -9,10 +9,7 @@ export type Client = {
 };
 
 // Clientes de otros servicios (soporte, consultoría…), además de los del portafolio web.
-const otherClients: Client[] = [
-  { name: "Avinco Panamá" },
-  { name: "Copasecuva" },
-];
+const otherClients: Client[] = [];
 
 export const clients: Client[] = [
   ...portfolio.map((p) => ({ name: p.name, inPortfolio: true })),

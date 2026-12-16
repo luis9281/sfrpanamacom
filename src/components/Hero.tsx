@@ -34,7 +34,7 @@ const mainAction: Action = {
   track: "hero-soluciones-ti",
   cta: { label: "Solicita tu cotización", href: `${contactPath}?tipo=cotizacion` },
   whatsapp: "Hola SFR, quiero una cotización de servicios TI. Lo que necesito es: ",
-  perks: ["Primera consulta gratis", "Soporte 24/7"],
+  perks: ["Primera consulta gratis", "24/7 con contrato fijo"],
   more: { label: "Ver todos los servicios", href: "#servicios" },
 };
 
@@ -51,7 +51,7 @@ const photoSlides: PhotoSlide[] = [
     urgentLabel: "Necesito ayuda ahora",
     whatsapp: "Hola SFR, necesito soporte remoto. El problema es: ",
     cta: { label: "Cómo funciona", href: remoteSupportPath },
-    perks: ["Conexión segura", "Atención 24/7", "Empresas y hogares"],
+    perks: ["Conexión segura", "24/7 con contrato", "Empresas y hogares"],
   },
   {
     track: "hero-paginas-web",
@@ -76,7 +76,7 @@ const photoSlides: PhotoSlide[] = [
     alt: "Equipo de trabajo revisando reportes en laptops y tablets",
     cta: { label: "Agenda tu consulta gratis", href: `${contactPath}?tipo=consulta&servicio=consultoria-de-sistemas` },
     whatsapp: "Hola SFR, quiero una consulta de TI para mi empresa. Lo que necesito resolver es: ",
-    perks: ["Primera consulta gratis", "Soporte 24/7"],
+    perks: ["Primera consulta gratis", "24/7 con contrato fijo"],
     more: { label: "¿Qué es la consultoría?", href: consultingPath },
   },
   {

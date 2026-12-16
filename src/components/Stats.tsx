@@ -3,7 +3,7 @@ import { clients } from "@/lib/clients";
 // Solo cifras que se pueden respaldar: los clientes se cuentan desde la lista real.
 const stats: { value: string; count?: number; suffix?: string; label: string }[] = [
   { value: "15+", count: 15, suffix: "+", label: "Años de experiencia" },
-  { value: "24/7", label: "Soporte disponible" },
+  { value: "24/7", label: "Soporte con contrato fijo" },
   { value: `${clients.length}+`, count: clients.length, suffix: "+", label: "Empresas que confían en SFR" },
   { value: "Gratis", label: "Primera consulta" },
 ];

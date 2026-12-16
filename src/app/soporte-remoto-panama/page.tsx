@@ -29,7 +29,7 @@ import { contactPath } from "@/lib/contact";
 
 const title = "Soporte Técnico Remoto en Panamá";
 const description =
-  "Soporte técnico remoto en Panamá para empresas y hogares: resolvemos fallas de Windows, correo, impresoras, virus y redes en minutos por conexión segura. Atención 24/7 por WhatsApp.";
+  "Soporte técnico remoto en Panamá para empresas y hogares: resolvemos fallas de Windows, correo, impresoras, virus y redes en minutos por conexión segura. Soporte 24/7 con contrato y atención por WhatsApp.";
 
 const whatsappMessage = "Hola, necesito soporte técnico remoto.";
 
@@ -87,7 +87,7 @@ const images = {
 
 const highlights = [
   { icon: Zap, label: "Conexión en minutos" },
-  { icon: Clock, label: "Atención 24/7" },
+  { icon: Clock, label: "24/7 con contrato fijo" },
   { icon: ShieldCheck, label: "Acceso cifrado y autorizado" },
 ];
 
@@ -321,7 +321,7 @@ export default function RemoteSupportPage() {
                   <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-brand-green opacity-75 motion-reduce:hidden" />
                   <span className="relative inline-flex h-3 w-3 rounded-full bg-brand-green" />
                 </span>
-                <span className="text-sm font-bold text-brand-ink">Soporte disponible 24/7</span>
+                <span className="text-sm font-bold text-brand-ink">Soporte 24/7 con contrato fijo</span>
               </div>
             </div>
           </div>

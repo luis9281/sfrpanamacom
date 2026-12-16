@@ -12,7 +12,7 @@ export const termItems = [
     icon: Clock,
     value: terms.onsiteResponse,
     label: "para visitas en sitio",
-    text: "Según la distancia a tu oficina.",
+    text: "En casos fortuitos, según la distancia. Con contrato fijo, soporte 24/7.",
   },
   {
     icon: MonitorSmartphone,
