@@ -25,6 +25,7 @@ import WhatsAppFloat from "@/components/WhatsAppFloat";
 import ScrollEffects from "@/components/ScrollEffects";
 import HeroCubes from "@/components/HeroCubes";
 import { remoteSupportPath, site, webDesignPath, whatsappLink } from "@/lib/site";
+import { contactPath } from "@/lib/contact";
 
 const title = "Soporte Técnico Remoto en Panamá";
 const description =
@@ -588,7 +589,12 @@ export default function RemoteSupportPage() {
 
         <FAQ items={remoteFaqs} title="Preguntas sobre soporte técnico remoto" />
 
-        <CTA />
+        <CTA
+          title="¿Algo dejó de funcionar en tu oficina?"
+          text="Escríbenos con una foto o una descripción de la falla y un técnico se conecta a tu equipo de forma segura."
+          whatsapp="Hola, necesito soporte técnico remoto. La falla es: "
+          formHref={`${contactPath}?tipo=soporte`}
+        />
       </main>
       <Footer />
       <WhatsAppFloat />

@@ -1,5 +1,6 @@
 import Image from "next/image";
-import { CheckCircle2 } from "lucide-react";
+import { CheckCircle2, MapPin, UserRound } from "lucide-react";
+import { site } from "@/lib/site";
 
 const reasons = [
   {
@@ -68,6 +69,41 @@ export default function WhyUs() {
                 </span>
               ))}
             </div>
+
+            <dl className="mt-8 grid gap-4 rounded-2xl border border-black/5 bg-white p-6 shadow-sm sm:grid-cols-2">
+              <div className="flex items-start gap-3">
+                <MapPin size={20} className="mt-0.5 shrink-0 text-brand-green-dark" />
+                <div>
+                  <dt className="text-xs font-bold uppercase tracking-wide text-brand-charcoal-light/70">Oficina</dt>
+                  <dd className="mt-1 text-sm font-semibold leading-relaxed text-brand-ink">
+                    <a
+                      href={site.mapsUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="underline-offset-4 hover:text-brand-green-dark hover:underline"
+                    >
+                      {site.streetAddress}
+                    </a>
+                    <span className="block font-normal text-brand-charcoal-light/80">Ciudad de Panamá</span>
+                  </dd>
+                </div>
+              </div>
+              <div className="flex items-start gap-3">
+                <UserRound size={20} className="mt-0.5 shrink-0 text-brand-green-dark" />
+                <div>
+                  <dt className="text-xs font-bold uppercase tracking-wide text-brand-charcoal-light/70">Te atiende</dt>
+                  <dd className="mt-1 text-sm font-semibold leading-relaxed text-brand-ink">
+                    {site.contactRole}
+                    <a
+                      href={site.phoneHref}
+                      className="block font-normal text-brand-charcoal-light/80 hover:text-brand-green-dark"
+                    >
+                      {site.phoneDisplay}
+                    </a>
+                  </dd>
+                </div>
+              </div>
+            </dl>
           </div>
 
           <div data-reveal="right" className="relative">

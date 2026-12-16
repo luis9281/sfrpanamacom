@@ -31,7 +31,7 @@ import {
   type ContactData,
   type ContactErrors,
 } from "@/lib/contact";
-import { whatsappLink } from "@/lib/site";
+import { privacyPath, whatsappLink } from "@/lib/site";
 
 declare global {
   interface Window {
@@ -564,7 +564,18 @@ export default function ContactForm({ services }: { services: ServiceGroup[] }) 
               aria-describedby={described("consent")}
               className="mt-0.5 h-5 w-5 shrink-0 rounded accent-brand-green-dark"
             />
-            Autorizo a System FR Panamá a usar estos datos únicamente para responder a mi solicitud.
+            <span>
+              Autorizo a System FR Panamá a usar estos datos únicamente para responder a mi solicitud,
+              según su{" "}
+              <a
+                href={privacyPath}
+                target="_blank"
+                className="font-semibold text-brand-green-dark underline underline-offset-4"
+              >
+                política de privacidad
+              </a>
+              .
+            </span>
           </label>
           {errors.consent && (
             <p id="cf-consent-error" className="mt-1.5 flex items-center gap-1.5 text-sm font-medium text-red-600">

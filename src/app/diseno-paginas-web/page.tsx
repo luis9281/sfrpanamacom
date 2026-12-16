@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import type { CSSProperties } from "react";
+import Link from "next/link";
 import {
   ArrowDown,
+  FileText,
   Cloud,
   Gauge,
   Globe,
@@ -21,6 +23,9 @@ import HeroCubes from "@/components/HeroCubes";
 import PortfolioGallery from "@/components/PortfolioGallery";
 import { portfolio } from "@/lib/portfolio";
 import { site, webDesignPath, whatsappLink } from "@/lib/site";
+import { contactPath } from "@/lib/contact";
+
+const webQuoteHref = `${contactPath}?tipo=cotizacion&servicio=diseno-y-desarrollo-web`;
 
 const title = "Diseño de Páginas Web en Panamá";
 const description =
@@ -192,14 +197,21 @@ export default function WebDesignPage() {
               </p>
 
               <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
+                <Link
+                  href={webQuoteHref}
+                  className="inline-flex items-center gap-2 rounded-full bg-brand-green px-7 py-3.5 text-sm font-bold text-brand-ink shadow-lg shadow-brand-green/20 transition-transform hover:scale-105 hover:bg-brand-green-dark hover:text-white"
+                >
+                  <FileText size={18} />
+                  Cotizar mi página web
+                </Link>
                 <a
                   href={whatsappLink("Hola, quiero cotizar el diseño de una página web.")}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-full bg-brand-green px-7 py-3.5 text-sm font-bold text-brand-ink shadow-lg shadow-brand-green/20 transition-transform hover:scale-105 hover:bg-brand-green-dark hover:text-white"
+                  className="inline-flex items-center gap-2 rounded-full border border-white/20 px-7 py-3.5 text-sm font-bold text-white transition-colors hover:border-brand-green hover:text-brand-green"
                 >
                   <MessageCircle size={18} />
-                  Cotizar mi página web
+                  WhatsApp
                 </a>
                 <a
                   href="#portafolio"
@@ -255,7 +267,7 @@ export default function WebDesignPage() {
         {/* Portafolio */}
         <section
           id="portafolio"
-          className="relative overflow-hidden bg-brand-green-light/40 py-20 lg:py-28"
+          className="relative scroll-mt-16 overflow-hidden bg-brand-green-light/40 py-20 lg:py-28"
         >
           <div aria-hidden="true" className="pointer-events-none absolute inset-0">
             <div data-parallax="0.2" className="absolute -right-24 top-20 h-96 w-96 rounded-full bg-brand-green/15 blur-3xl" />
@@ -330,7 +342,12 @@ export default function WebDesignPage() {
           </div>
         </section>
 
-        <CTA />
+        <CTA
+          title="¿Tu empresa necesita una página web que venda?"
+          text="Cuéntanos qué hace tu negocio y te enviamos una propuesta con diseño, hosting, dominio y correo incluidos."
+          whatsapp="Hola, quiero cotizar el diseño de una página web."
+          formHref={webQuoteHref}
+        />
       </main>
       <Footer />
       <WhatsAppFloat />

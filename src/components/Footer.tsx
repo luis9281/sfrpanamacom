@@ -1,16 +1,18 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Mail, MapPin, Phone, Send } from "lucide-react";
-import { contactPath } from "@/lib/contact";
-import { consultingPath, navLinks, remoteSupportPath, site, webDesignPath } from "@/lib/site";
+import { contactPath, slugify } from "@/lib/contact";
+import { consultingPath, navLinks, privacyPath, remoteSupportPath, site, webDesignPath } from "@/lib/site";
 
+// Los servicios sin página propia llevan a su tarjeta en el inicio, no al principio de la página.
 const serviceLinks = [
   { label: "Consultoría de Sistemas", href: consultingPath },
-  { label: "Servicios Cloud AWS", href: "/#servicios" },
+  { label: "Servicios Cloud AWS", href: `/#${slugify("Servicios Cloud AWS")}` },
   { label: "Diseño de Páginas Web", href: webDesignPath },
   { label: "Soporte Técnico Remoto", href: remoteSupportPath },
-  { label: "Seguridad Informática", href: "/#servicios" },
-  { label: "Soporte a Redes y Hardware", href: "/#servicios" },
+  { label: "Seguridad Informática", href: `/#${slugify("Seguridad Informática")}` },
+  { label: "Soporte a Redes", href: `/#${slugify("Soporte a Redes")}` },
+  { label: "Soporte a Hardware", href: `/#${slugify("Soporte a Hardware")}` },
   { label: "Soluciones con Inteligencia Artificial", href: "/#ia" },
 ];
 
@@ -101,9 +103,16 @@ export default function Footer() {
                   {site.email}
                 </a>
               </li>
-              <li className="flex items-start gap-3 text-sm text-white/60">
-                <MapPin size={18} className="mt-0.5 shrink-0" />
-                {site.address}
+              <li>
+                <a
+                  href={site.mapsUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-start gap-3 text-sm text-white/60 transition-colors hover:text-brand-green"
+                >
+                  <MapPin size={18} className="mt-0.5 shrink-0" />
+                  {site.address}
+                </a>
               </li>
             </ul>
           </div>
@@ -114,9 +123,12 @@ export default function Footer() {
             © {new Date().getFullYear()} {site.legalName}. Todos los derechos
             reservados.
           </p>
-          <p className="text-xs text-white/60">
-            Panamá, República de Panamá
-          </p>
+          <Link
+            href={privacyPath}
+            className="text-xs text-white/60 underline-offset-4 transition-colors hover:text-brand-green hover:underline"
+          >
+            Política de privacidad
+          </Link>
         </div>
       </div>
     </footer>

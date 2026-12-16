@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import QuickAccess from "@/components/QuickAccess";
+import ClientsStrip from "@/components/ClientsStrip";
 import Stats from "@/components/Stats";
 import Services from "@/components/Services";
 import AISolutions from "@/components/AISolutions";
@@ -24,6 +25,7 @@ export default function Home() {
       <main>
         <Hero />
         <QuickAccess />
+        <ClientsStrip />
         <Stats />
         <div aria-hidden="true" className="h-[2px] bg-brand-green" />
         <Services />

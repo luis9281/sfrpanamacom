@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { consultingPath, remoteSupportPath, site, webDesignPath } from "@/lib/site";
+import { consultingPath, privacyPath, remoteSupportPath, site, webDesignPath } from "@/lib/site";
 import { portfolio } from "@/lib/portfolio";
 import { contactPath } from "@/lib/contact";
 
@@ -44,6 +44,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: new Date(),
       changeFrequency: "yearly",
       priority: 0.7,
+    },
+    {
+      url: `${site.url}${privacyPath}`,
+      lastModified: new Date(),
+      changeFrequency: "yearly",
+      priority: 0.3,
     },
   ];
 }

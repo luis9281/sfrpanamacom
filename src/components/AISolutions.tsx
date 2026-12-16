@@ -86,11 +86,11 @@ export default function AISolutions() {
             Inteligencia artificial para empresas en Panamá
           </h2>
           <p className="mt-4 text-base leading-relaxed text-white/70">
-            Empresas que implementan nuestras soluciones de IA logran hasta un{" "}
+            Automatizamos las tareas repetitivas de tu empresa para que tu equipo{" "}
             <span className="font-bold text-brand-green">
-              40% de reducción en costos operativos
-            </span>{" "}
-            y duplican su velocidad de respuesta al cliente.
+              responda más rápido y con menos costo
+            </span>
+            .
           </p>
         </div>
 

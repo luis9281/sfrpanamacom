@@ -32,10 +32,8 @@ export default function Header() {
 
   return (
     <header
-      className={`sticky top-0 z-50 w-full transition-all duration-300 ${
-        scrolled
-          ? "bg-white/95 shadow-sm lg:backdrop-blur"
-          : "bg-white/95 lg:bg-white/80 lg:backdrop-blur"
+      className={`sticky top-0 z-50 w-full bg-white transition-shadow duration-300 ${
+        scrolled ? "shadow-sm" : ""
       }`}
     >
       <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-3 lg:px-8">

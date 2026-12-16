@@ -17,7 +17,7 @@ export const faqs = [
   {
     question: "¿Cómo puede la inteligencia artificial ayudar a una pyme?",
     answer:
-      "Implementamos chatbots y agentes con IA para WhatsApp y sitios web, automatización de procesos como facturación y reportes, análisis predictivo, generación de contenido e integración de IA con CRM y ERP. Las empresas que implementan nuestras soluciones logran hasta 40% de reducción en costos operativos.",
+      "Implementamos chatbots y agentes con IA para WhatsApp y sitios web, automatización de procesos como facturación y reportes, análisis predictivo, generación de contenido e integración de IA con CRM y ERP. El objetivo es quitarle a tu equipo las tareas repetitivas para que responda más rápido y con menos costo.",
   },
   {
     question: "¿Trabajan con pequeñas y medianas empresas?",

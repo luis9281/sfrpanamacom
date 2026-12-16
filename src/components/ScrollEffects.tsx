@@ -26,7 +26,8 @@ export default function ScrollEffects() {
       const duration = 1400;
       const start = performance.now();
       const step = (now: number) => {
-        const t = Math.min((now - start) / duration, 1);
+        // El tiempo del primer cuadro puede ser anterior a `start`: sin el mínimo en 0 el número sale negativo.
+        const t = Math.min(Math.max((now - start) / duration, 0), 1);
         const eased = 1 - Math.pow(1 - t, 3);
         el.textContent = `${Math.round(target * eased)}${suffix}`;
         if (t < 1) requestAnimationFrame(step);

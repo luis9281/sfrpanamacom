@@ -11,8 +11,15 @@ export const site = {
   phoneHref: "tel:+50766712959",
   whatsappNumber: "50766712959",
   email: "ventas@sfrpanama.com",
-  address: "Panamá, República de Panamá",
+  streetAddress: "Ave. Justo Arosemena, Edificio Vallarino, piso 4, local C",
+  address: "Ave. Justo Arosemena, Edificio Vallarino, piso 4, local C, Ciudad de Panamá",
+  mapsUrl:
+    "https://www.google.com/maps/search/?api=1&query=" +
+    encodeURIComponent("Edificio Vallarino, Avenida Justo Arosemena, Panamá"),
+  contactRole: "Administrador General",
 };
+
+export const privacyPath = "/politica-de-privacidad";
 
 export const whatsappLink = (message: string) =>
   `https://wa.me/${site.whatsappNumber}?text=${encodeURIComponent(message)}`;
@@ -36,6 +43,7 @@ export const navLinks: NavLink[] = [
       { label: "Consultoría de Sistemas", href: consultingPath },
       { label: "Diseño Web", href: webDesignPath },
       { label: "Soporte Técnico", href: remoteSupportPath },
+      { label: "Ver todos los servicios", href: "/#servicios" },
     ],
   },
   { label: "Soluciones IA", href: "/#ia" },

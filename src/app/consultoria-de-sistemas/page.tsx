@@ -424,7 +424,12 @@ export default function ConsultingPage() {
 
         <FAQ items={consultingFaqs} title="Preguntas sobre la consultoría de sistemas" />
 
-        <CTA />
+        <CTA
+          title="¿No sabes por dónde empezar con la tecnología de tu empresa?"
+          text="La primera consulta es gratis. Revisamos cómo trabajas hoy y te decimos qué resolver primero, sin palabras complicadas."
+          whatsapp="Hola, quiero agendar una consulta de sistemas gratuita."
+          formHref={formHref}
+        />
       </main>
       <Footer />
       <WhatsAppFloat />

@@ -21,6 +21,7 @@ const jsonLd = {
       email: site.email,
       address: {
         "@type": "PostalAddress",
+        streetAddress: site.streetAddress,
         addressLocality: "Panamá",
         addressCountry: "PA",
       },

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Clock, Mail, MessageCircle, Phone } from "lucide-react";
+import { Clock, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import WhatsAppFloat from "@/components/WhatsAppFloat";
@@ -43,6 +43,7 @@ const channels = [
   },
   { icon: Phone, label: "Llamada", value: site.phoneDisplay, href: site.phoneHref },
   { icon: Mail, label: "Correo", value: site.email, href: `mailto:${site.email}` },
+  { icon: MapPin, label: "Oficina", value: site.streetAddress, href: site.mapsUrl, external: true },
 ];
 
 const steps = [
@@ -104,7 +105,7 @@ export default function ContactPage() {
                       </span>
                       <span className="min-w-0">
                         <span className="block text-xs font-semibold uppercase tracking-wide text-white/50">{channel.label}</span>
-                        <span className="block truncate text-sm font-bold group-hover:text-brand-green">{channel.value}</span>
+                        <span className="block text-sm font-bold [overflow-wrap:anywhere] group-hover:text-brand-green">{channel.value}</span>
                       </span>
                     </a>
                   </li>

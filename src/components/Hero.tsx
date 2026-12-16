@@ -157,7 +157,9 @@ function Actions({ track, cta, whatsapp, perks, more, urgentLabel }: Action) {
 
 function MainSlide() {
   return (
-    <div className="relative mx-auto grid h-full max-w-7xl gap-12 px-5 pt-20 pb-28 lg:grid-cols-2 lg:items-center lg:px-8 lg:pt-12 lg:pb-24 xl:pt-8 xl:pb-20">
+    // content-center: en celular las fotos hacen el carrusel más alto que este slide;
+    // centrarlo reparte el espacio arriba y abajo en vez de dejar un hueco bajo los botones.
+    <div className="relative mx-auto grid h-full max-w-7xl content-center gap-12 px-5 pt-20 pb-28 lg:grid-cols-2 lg:items-center lg:px-8 lg:pt-12 lg:pb-24 xl:pt-8 xl:pb-20">
       <div>
         <span className="hero-anim inline-flex items-center gap-2 rounded-full border border-brand-green/40 bg-brand-green/10 px-4 py-1.5 text-xs font-bold uppercase tracking-wide text-brand-green">
           Más de 15 años impulsando empresas en Panamá
