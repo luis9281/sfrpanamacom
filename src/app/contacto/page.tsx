@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Clock, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
+import Image from "next/image";
+import { Clock, Mail, MapPin, MessageCircle, Phone, Wallet } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import WhatsAppFloat from "@/components/WhatsAppFloat";
@@ -8,7 +9,7 @@ import ContactForm, { type ServiceGroup } from "@/components/ContactForm";
 import { services } from "@/components/Services";
 import { solutions } from "@/components/AISolutions";
 import { contactPath } from "@/lib/contact";
-import { site, whatsappLink } from "@/lib/site";
+import { site, terms, whatsappLink } from "@/lib/site";
 
 const title = "Contacto y cotizaciones";
 const description =
@@ -90,8 +91,20 @@ export default function ContactPage() {
           {/* Canales y proceso */}
           <aside className="space-y-6 lg:-mt-32">
             <div className="rounded-3xl border border-white/10 bg-brand-ink p-7 text-white shadow-xl">
-              <h2 className="font-heading text-lg font-bold">¿Prefieres hablar ya?</h2>
-              <p className="mt-1.5 text-sm text-white/60">Escríbenos o llámanos directamente.</p>
+              <div className="flex items-center gap-4">
+                <Image
+                  src={site.contactAvatar}
+                  alt="Ilustración del técnico de SFR que te atiende"
+                  width={56}
+                  height={56}
+                  unoptimized
+                  className="h-14 w-14 shrink-0 rounded-full ring-2 ring-brand-green/40"
+                />
+                <div>
+                  <h2 className="font-heading text-lg font-bold">¿Prefieres hablar ya?</h2>
+                  <p className="mt-0.5 text-sm text-white/60">Te atiende el {site.contactRole}.</p>
+                </div>
+              </div>
               <ul className="mt-6 space-y-3">
                 {channels.map((channel) => (
                   <li key={channel.label}>
@@ -114,6 +127,13 @@ export default function ContactPage() {
               <p className="mt-6 flex items-center gap-2.5 border-t border-white/10 pt-5 text-sm text-white/70">
                 <Clock size={17} className="shrink-0 text-brand-green" />
                 Soporte técnico disponible 24/7
+              </p>
+              <p className="mt-3 flex items-start gap-2.5 text-sm text-white/70">
+                <Wallet size={17} className="mt-0.5 shrink-0 text-brand-green" />
+                <span>
+                  Consultas desde {terms.consultFrom}. Visitas en sitio en {terms.onsiteResponse}, según la
+                  distancia, o soporte remoto si la falla lo permite.
+                </span>
               </p>
             </div>
 

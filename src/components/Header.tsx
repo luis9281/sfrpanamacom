@@ -67,7 +67,7 @@ export default function Header() {
                 </Link>
                 {/* Submenú: se abre con el mouse o al navegar con el teclado */}
                 <div className="invisible absolute left-1/2 top-full z-50 -translate-x-1/2 pt-3 opacity-0 transition-all duration-200 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
-                  <ul className="min-w-52 rounded-2xl border border-black/5 bg-white p-2 shadow-xl">
+                  <ul className="grid w-[34rem] grid-cols-2 gap-x-1 rounded-2xl border border-black/5 bg-white p-2 shadow-xl">
                     {link.children.map((child) => (
                       <li key={child.href}>
                         <Link

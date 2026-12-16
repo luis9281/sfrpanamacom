@@ -1,6 +1,6 @@
 import Image from "next/image";
-import { CheckCircle2, MapPin, UserRound } from "lucide-react";
-import { site } from "@/lib/site";
+import { CheckCircle2, MapPin } from "lucide-react";
+import { site, terms } from "@/lib/site";
 
 const reasons = [
   {
@@ -12,12 +12,12 @@ const reasons = [
     description: "Tu operación TI nunca se detiene, ni siquiera un momento.",
   },
   {
-    title: "Ahorro de hasta 60%",
-    description: "Reduce costos de infraestructura migrando a AWS.",
+    title: `Consultas desde ${terms.consultFrom}`,
+    description: "Te decimos el costo antes de empezar, sin sorpresas.",
   },
   {
-    title: "Hasta 50% menos costo",
-    description: "Frente a mantener un equipo de TI interno.",
+    title: `Visitas en ${terms.onsiteResponse}`,
+    description: "Según la distancia, y soporte remoto cuando la falla lo permite.",
   },
 ];
 
@@ -89,7 +89,14 @@ export default function WhyUs() {
                 </div>
               </div>
               <div className="flex items-start gap-3">
-                <UserRound size={20} className="mt-0.5 shrink-0 text-brand-green-dark" />
+                <Image
+                  src={site.contactAvatar}
+                  alt="Ilustración del técnico de SFR que te atiende"
+                  width={56}
+                  height={56}
+                  unoptimized
+                  className="h-14 w-14 shrink-0 rounded-full ring-2 ring-brand-green/30"
+                />
                 <div>
                   <dt className="text-xs font-bold uppercase tracking-wide text-brand-charcoal-light/70">Te atiende</dt>
                   <dd className="mt-1 text-sm font-semibold leading-relaxed text-brand-ink">

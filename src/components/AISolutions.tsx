@@ -6,9 +6,11 @@ import {
   Plug,
   ShieldAlert,
   MessageCircle,
+  ArrowRight,
 } from "lucide-react";
+import Link from "next/link";
 import type { CSSProperties } from "react";
-import { whatsappLink } from "@/lib/site";
+import { aiPath, whatsappLink } from "@/lib/site";
 import { contactPath } from "@/lib/contact";
 
 export const solutions = [
@@ -99,9 +101,10 @@ export default function AISolutions() {
           className="mt-14 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3"
         >
           {solutions.map((solution) => (
-            <div
+            <Link
               key={solution.title}
-              className="rounded-2xl border border-white/10 bg-white/5 p-7 transition-colors lg:backdrop-blur hover:border-brand-green/40 hover:bg-white/10"
+              href={aiPath}
+              className="group block rounded-2xl border border-white/10 bg-white/5 p-7 transition-colors lg:backdrop-blur hover:border-brand-green/40 hover:bg-white/10"
             >
               <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-brand-green/15 text-brand-green">
                 <solution.icon size={22} />
@@ -112,7 +115,11 @@ export default function AISolutions() {
               <p className="mt-2 text-sm leading-relaxed text-white/60">
                 {solution.description}
               </p>
-            </div>
+              <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-brand-green transition-all group-hover:gap-2.5">
+                Ver más
+                <ArrowRight size={16} />
+              </span>
+            </Link>
           ))}
         </div>
 

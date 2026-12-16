@@ -176,17 +176,17 @@ const remoteFaqs = [
   {
     question: "¿Cuánto tarda la atención de soporte remoto en Panamá?",
     answer:
-      "La mayoría de los casos se atienden el mismo día y muchos se resuelven en menos de una hora. Brindamos atención 24/7 para empresas con plan de soporte.",
+      "Si la falla se puede resolver a distancia, nos conectamos por soporte remoto sin esperar una visita. Cuando hace falta ir a tu oficina, la visita en sitio se atiende en 12 a 24 horas, según la distancia. Las consultas técnicas empiezan desde B/. 35.",
   },
   {
     question: "¿Qué pasa si el problema no se puede resolver de forma remota?",
     answer:
-      "Si la falla es de hardware, cableado o requiere reemplazo de piezas, coordinamos una visita técnica en sitio en la Ciudad de Panamá y alrededores, o gestionamos el equipo de reemplazo.",
+      "Si la falla es de hardware, cableado o requiere reemplazo de piezas, coordinamos una visita técnica en sitio (en 12 a 24 horas, según la distancia), o gestionamos el equipo de reemplazo.",
   },
   {
     question: "¿Ofrecen planes de soporte remoto mensual para empresas?",
     answer:
-      "Sí. Tenemos planes de mesa de ayuda (help desk) con un número de equipos o usuarios cubiertos, mantenimiento preventivo y monitoreo. Contratar soporte TI outsourcing puede costar hasta 50% menos que mantener un equipo interno.",
+      "Sí. Tenemos planes de mesa de ayuda (help desk) con un número de equipos o usuarios cubiertos, mantenimiento preventivo y monitoreo.",
   },
 ];
 

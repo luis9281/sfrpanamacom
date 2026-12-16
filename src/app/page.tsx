@@ -5,6 +5,7 @@ import QuickAccess from "@/components/QuickAccess";
 import ClientsStrip from "@/components/ClientsStrip";
 import Stats from "@/components/Stats";
 import Services from "@/components/Services";
+import TermsSection from "@/components/TermsSection";
 import AISolutions from "@/components/AISolutions";
 import WhyUs from "@/components/WhyUs";
 import FAQ from "@/components/FAQ";
@@ -29,6 +30,7 @@ export default function Home() {
         <Stats />
         <div aria-hidden="true" className="h-[2px] bg-brand-green" />
         <Services />
+        <TermsSection />
         <AISolutions />
         <WhyUs />
         <FAQ />

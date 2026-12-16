@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="t">
+  <title id="t">Ilustración de un técnico de SFR Panamá con audífonos</title>
+  <defs>
+    <clipPath id="c"><circle cx="120" cy="120" r="120"/></clipPath>
+  </defs>
+  <circle cx="120" cy="120" r="120" fill="#e8f5db"/>
+  <g clip-path="url(#c)">
+    <circle cx="190" cy="52" r="46" fill="#7cc242" opacity=".25"/>
+    <!-- Cuerpo: polo gris oscuro con cuello verde -->
+    <path d="M34 244c0-48 36-74 86-74s86 26 86 74z" fill="#2c3134"/>
+    <path d="M96 172l24 30 24-30z" fill="#7cc242"/>
+    <path d="M120 202v38" stroke="#1f2325" stroke-width="2" opacity=".5"/>
+    <!-- Cuello -->
+    <path d="M104 140h32v26c0 9-7 16-16 16s-16-7-16-16z" fill="#c98a62"/>
+    <!-- Orejas -->
+    <circle cx="80" cy="113" r="10" fill="#d4956b"/>
+    <circle cx="160" cy="113" r="10" fill="#d4956b"/>
+    <!-- Cara -->
+    <ellipse cx="120" cy="108" rx="40" ry="46" fill="#e2a77c"/>
+    <!-- Cabello -->
+    <path d="M78 104c-4-34 18-52 44-52 30 0 46 20 40 52-4-14-16-22-32-21-14 1-26-4-38 2-8 4-12 10-14 19z" fill="#2b211d"/>
+    <!-- Cejas -->
+    <path d="M97 101q7-5 14 0M129 101q7-5 14 0" stroke="#2b211d" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <!-- Ojos -->
+    <circle cx="104" cy="113" r="4.2" fill="#2b211d"/>
+    <circle cx="136" cy="113" r="4.2" fill="#2b211d"/>
+    <circle cx="105.4" cy="111.6" r="1.2" fill="#fff"/>
+    <circle cx="137.4" cy="111.6" r="1.2" fill="#fff"/>
+    <!-- Mejillas y sonrisa -->
+    <circle cx="96" cy="128" r="7" fill="#e88f7a" opacity=".35"/>
+    <circle cx="144" cy="128" r="7" fill="#e88f7a" opacity=".35"/>
+    <path d="M106 132q14 13 28 0" stroke="#8a4a32" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <!-- Audífonos con micrófono -->
+    <path d="M76 110c0-50 88-50 88 0" stroke="#171a1b" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <rect x="68" y="99" width="17" height="27" rx="8" fill="#171a1b"/>
+    <rect x="155" y="99" width="17" height="27" rx="8" fill="#171a1b"/>
+    <path d="M77 125c2 20 16 27 30 25" stroke="#171a1b" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <circle cx="109" cy="150" r="5.5" fill="#7cc242"/>
+  </g>
+</svg>

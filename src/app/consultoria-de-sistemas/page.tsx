@@ -110,7 +110,7 @@ const consultingFaqs = [
   {
     question: "¿Cuánto cuesta la consultoría de sistemas?",
     answer:
-      "La primera consulta es gratuita. Después de conocer tu empresa te enviamos una propuesta con el costo antes de empezar, sin compromiso.",
+      "La primera conversación para conocer tu empresa es gratuita. Después te enviamos una propuesta con el costo antes de empezar, sin compromiso. Las consultas técnicas empiezan desde B/. 35.",
   },
   {
     question: "¿Qué recibo al final de la consultoría?",

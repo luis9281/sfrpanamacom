@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { consultingPath, privacyPath, remoteSupportPath, site, webDesignPath } from "@/lib/site";
 import { portfolio } from "@/lib/portfolio";
 import { contactPath } from "@/lib/contact";
+import { servicePages } from "@/lib/servicePages";
 
 export const dynamic = "force-static";
 
@@ -39,6 +40,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
         (name) => `${site.url}/images/consultoria/${name}.webp`,
       ),
     },
+    ...servicePages.map((page) => ({
+      url: `${site.url}${page.path}`,
+      lastModified: new Date(),
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    })),
     {
       url: `${site.url}${contactPath}`,
       lastModified: new Date(),

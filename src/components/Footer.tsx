@@ -1,20 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Mail, MapPin, Phone, Send } from "lucide-react";
-import { contactPath, slugify } from "@/lib/contact";
-import { consultingPath, navLinks, privacyPath, remoteSupportPath, site, webDesignPath } from "@/lib/site";
+import { contactPath } from "@/lib/contact";
+import { navLinks, privacyPath, serviceLinks, site } from "@/lib/site";
 
-// Los servicios sin página propia llevan a su tarjeta en el inicio, no al principio de la página.
-const serviceLinks = [
-  { label: "Consultoría de Sistemas", href: consultingPath },
-  { label: "Servicios Cloud AWS", href: `/#${slugify("Servicios Cloud AWS")}` },
-  { label: "Diseño de Páginas Web", href: webDesignPath },
-  { label: "Soporte Técnico Remoto", href: remoteSupportPath },
-  { label: "Seguridad Informática", href: `/#${slugify("Seguridad Informática")}` },
-  { label: "Soporte a Redes", href: `/#${slugify("Soporte a Redes")}` },
-  { label: "Soporte a Hardware", href: `/#${slugify("Soporte a Hardware")}` },
-  { label: "Soluciones con Inteligencia Artificial", href: "/#ia" },
-];
+
 
 export default function Footer() {
   return (

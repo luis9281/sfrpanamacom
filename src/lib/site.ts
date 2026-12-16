@@ -17,6 +17,14 @@ export const site = {
     "https://www.google.com/maps/search/?api=1&query=" +
     encodeURIComponent("Edificio Vallarino, Avenida Justo Arosemena, Panamá"),
   contactRole: "Administrador General",
+  /** Ilustración de quien atiende (no es una foto real). */
+  contactAvatar: "/images/equipo/avatar-sfr.svg",
+};
+
+// Precios y tiempos: un solo lugar para cambiarlos en todo el sitio.
+export const terms = {
+  consultFrom: "B/.\u00a035", // espacio que no se corta de línea
+  onsiteResponse: "12 a 24 horas",
 };
 
 export const privacyPath = "/politica-de-privacidad";
@@ -27,6 +35,21 @@ export const whatsappLink = (message: string) =>
 export const webDesignPath = "/diseno-paginas-web";
 export const remoteSupportPath = "/soporte-remoto-panama";
 export const consultingPath = "/consultoria-de-sistemas";
+export const aiPath = "/inteligencia-artificial-empresas";
+
+/** Todas las páginas de servicio, en el orden de los menús. Las rutas coinciden con lib/servicePages.ts. */
+export const serviceLinks = [
+  { label: "Soporte Técnico Remoto", href: remoteSupportPath },
+  { label: "Mantenimiento de Computadoras", href: "/mantenimiento-de-computadoras" },
+  { label: "Redes y Cableado", href: "/redes-y-cableado-estructurado" },
+  { label: "Seguridad Informática", href: "/seguridad-informatica" },
+  { label: "Cloud AWS", href: "/servicios-cloud-aws" },
+  { label: "Hosting, Dominios y Correo", href: "/hosting-dominios-correo-panama" },
+  { label: "Diseño de Páginas Web", href: webDesignPath },
+  { label: "Desarrollo de Aplicaciones", href: "/desarrollo-de-aplicaciones" },
+  { label: "Inteligencia Artificial", href: aiPath },
+  { label: "Consultoría de Sistemas", href: consultingPath },
+];
 
 type NavLink = {
   label: string;
@@ -39,14 +62,9 @@ export const navLinks: NavLink[] = [
   {
     label: "Servicios",
     href: "/#servicios",
-    children: [
-      { label: "Consultoría de Sistemas", href: consultingPath },
-      { label: "Diseño Web", href: webDesignPath },
-      { label: "Soporte Técnico", href: remoteSupportPath },
-      { label: "Ver todos los servicios", href: "/#servicios" },
-    ],
+    children: [...serviceLinks, { label: "Ver todos los servicios", href: "/#servicios" }],
   },
-  { label: "Soluciones IA", href: "/#ia" },
+  { label: "Soluciones IA", href: aiPath },
   { label: "Nosotros", href: "/#nosotros" },
   { label: "Preguntas", href: "/#preguntas" },
   { label: "Contacto", href: "/contacto" },

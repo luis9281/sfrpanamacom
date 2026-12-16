@@ -27,18 +27,24 @@ export const services = [
     title: "Desarrollo de Aplicaciones",
     description:
       "Aplicaciones web y móviles a la medida, diseñadas según los procesos y necesidades de tu negocio.",
+    href: "/desarrollo-de-aplicaciones",
+    cta: "Ver más",
   },
   {
     icon: ShieldCheck,
     title: "Seguridad Informática",
     description:
       "Antivirus, firewalls, respaldos y protección integral de la información de tu empresa frente a ciberataques.",
+    href: "/seguridad-informatica",
+    cta: "Ver más",
   },
   {
     icon: Cloud,
     title: "Servicios Cloud AWS",
     description:
-      "Migración y administración en Amazon Web Services: EC2, S3 y servidores con alta disponibilidad, con ahorros de hasta 60%.",
+      "Migración y administración en Amazon Web Services: EC2, S3 y servidores con alta disponibilidad, pagando solo por lo que usas.",
+    href: "/servicios-cloud-aws",
+    cta: "Ver más",
   },
   {
     icon: LayoutTemplate,
@@ -53,18 +59,24 @@ export const services = [
     title: "Hosting y Servidores",
     description:
       "Dominios, hosting, correo, cPanel y administración de bases de datos.",
+    href: "/hosting-dominios-correo-panama",
+    cta: "Ver más",
   },
   {
     icon: Network,
     title: "Soporte a Redes",
     description:
       "Configuración LAN/WiFi, verificación de seguridad y telefonía IP.",
+    href: "/redes-y-cableado-estructurado",
+    cta: "Ver más",
   },
   {
     icon: Wrench,
     title: "Soporte a Hardware",
     description:
       "Diagnóstico físico, reemplazo de partes e instalación de equipos.",
+    href: "/mantenimiento-de-computadoras",
+    cta: "Ver más",
   },
   {
     icon: Laptop,

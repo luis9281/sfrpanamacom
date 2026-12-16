@@ -10,9 +10,9 @@ export const faqs = [
       "Sí. Brindamos soporte técnico 24/7 para que la operación TI de tu empresa no se detenga. Atendemos mantenimiento, reparaciones, servidores, redes LAN/WiFi, Windows, Linux y cableado estructurado.",
   },
   {
-    question: "¿Cuánto puede ahorrar mi empresa con el outsourcing de TI?",
+    question: "¿Cuánto cuesta el soporte técnico y cuánto tardan en atender?",
     answer:
-      "Contratar nuestro soporte TI outsourcing puede costar hasta 50% menos que mantener un equipo de TI interno. Además, migrar tu infraestructura a la nube de AWS puede reducir hasta 60% los costos de infraestructura.",
+      "Las consultas técnicas empiezan desde B/. 35 y siempre te decimos el costo antes de empezar. Las visitas en sitio se atienden en 12 a 24 horas, según la distancia; si la falla se puede resolver a distancia, te atendemos por soporte remoto.",
   },
   {
     question: "¿Cómo puede la inteligencia artificial ayudar a una pyme?",
